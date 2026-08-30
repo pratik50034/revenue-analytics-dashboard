@@ -23,7 +23,7 @@
 ## ✊ Motivation
 Revenut is being developed as a lightweight, open source alternative to [Stripe's mobile app](https://support.stripe.com/questions/stripe-iphone-and-android-mobile-apps-mobile-dashboard-app-for-standard-direct-users) after my SaaS[^1] experienced fraudulent activity in the form of [card testing](https://stripe.com/docs/disputes/prevention/card-testing). Many other Stripe customers have voiced their problems with card testing too[^2][^3] and although Stripe confirmed card testing has ceased on my website, the problem persists where fraudulent transactions and customers are still included in Stripe's mobile app reporting. As a result, the numbers and charts displayed simply do not reflect actuals. 
 
-Unfortunately Stripe is unable to [modify the revenue data or financial reports on the dashboard at this point](docs/assets/Revenut-Screenshot-Stripe-Email.png) so the Stripe mobile app, as convenient and fast as it is, does not accurately display metrics including `Gross Volume` and `New Customers`. 
+ 
 
 I looked into using another SaaS analytics service but they all charge a premium amount and still do not provide some of the metrics I find useful for my freemium business model. I then decided to build Revenut and open-source it so fellow SaaS owners can get accurate and transparent SaaS metrics conveniently at no cost.
 
@@ -111,10 +111,3 @@ If you like Revenut, please star this repo or consider sponsoring. If you want t
 The Revenut source code is made available under the [**Apache 2.0 license**](LICENSE).
 
 
-## 🙌 Acknowledgements
-- [https://stripe.com/docs/api](https://stripe.com/docs/api)
-
-
-[^1]: https://Last10K.com
-[^2]: https://news.ycombinator.com/item?id=36197024
-[^3]: https://news.ycombinator.com/item?id=35682534
