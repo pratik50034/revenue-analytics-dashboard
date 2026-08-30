@@ -17,8 +17,7 @@
   <a href="https://github.com/hbcondo/revenut-app/wiki">Wiki</a> | <a href="https://app.revenut.com">Demo</a> | <a href="https://github.com/hbcondo/revenut-api">API</a>
 </div>
 
----
-> By Amar Kota - [Hire me](https://amarkota.com/resume)
+
 
 ## ✊ Motivation
 Revenut is being developed as a lightweight, open source alternative to [Stripe's mobile app](https://support.stripe.com/questions/stripe-iphone-and-android-mobile-apps-mobile-dashboard-app-for-standard-direct-users) after my SaaS[^1] experienced fraudulent activity in the form of [card testing](https://stripe.com/docs/disputes/prevention/card-testing). Many other Stripe customers have voiced their problems with card testing too[^2][^3] and although Stripe confirmed card testing has ceased on my website, the problem persists where fraudulent transactions and customers are still included in Stripe's mobile app reporting. As a result, the numbers and charts displayed simply do not reflect actuals. 
@@ -103,11 +102,5 @@ SaaS owners can generate revenue from multiple sources including app stores, adv
 - [ ] Google Play Store
 
 
-## 👪 Contributing
-If you like Revenut, please star this repo or consider sponsoring. If you want to make Revenut better, feel free to submit a PR, log an issue or [contact me](https://amarkota.com/contact) directly.
-
-
-## 🔖 License
-The Revenut source code is made available under the [**Apache 2.0 license**](LICENSE).
 
 
